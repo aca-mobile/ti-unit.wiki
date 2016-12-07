@@ -1,9 +1,6 @@
-# Prerequisites
+# Installation
 
 * install jasmine-npm (see https://github.com/jasmine/jasmine-npm)
-
-# Using tiUnit in your project
-
 * install tiunit (add a dependency to your package.json or install it manually)
 
 ```
