@@ -17,7 +17,7 @@ npm install git+ssh://github.com/aca-mobile/ti-unit.git#1.0.0 --save-dev
 
 # Execute your tests
 
-To execute your tests, simply exceute the _jasmine_ command from within the root folder of your project
+To execute your tests, simply execute the _jasmine_ command from within the root folder of your project
 
 # Mocking the Ti namespace
 
