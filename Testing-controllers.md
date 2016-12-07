@@ -1,9 +1,10 @@
 The question arises: "Should we really test controllers?". This depends. How much logic do we want inside a controller? And if there is only 'glue' code inside a controller, why should we unit test them? Is there still a valid reason? I guess not, though it depends case by case.
-But if we do, we need to keep following points in mind:
-don't reference properties, always use getters and setters in your code, eg. $.username.value versus $.username.getValue()
-add a modules.exports.test block which exports the test functions
-Example controller:
 
+But if we do, we need to keep following points in mind:
+* don't reference properties, always use getters and setters in your code, eg. $.username.value versus $.username.getValue()
+* add a modules.exports.test block which exports the test functions
+
+Example controller:
 ```
 var UserManager = require('user.manager');
 function _onAuthSuccess() {
