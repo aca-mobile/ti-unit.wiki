@@ -17,11 +17,14 @@ it('should show error message when a login error has occured', function(){
     expect(Alloy.Globals.notifications.showError).toHaveBeenCalledWith(‘my.message’);
 });
 ```
+## $
 
-## $, Alloy.Globals, Alloy.CFG
+Simply call #createControllerMock with the path to your controller, and assign this to a global variable $.
 
-We need to manually create mock implementations of _$_, _Alloy.Globals_ and _Alloy.CFG_ and put them in the global scope. We are currently investigating if we can lessen the boilerplate by auto-generating these controllers in the following way, though this feature is still under development.
-```
-var $ = require('tiunit/mockcontroller').createControllerMock('./app/controllers/myController.js');
-```
+$ = require('tiunit/mockcontroller').createControllerMock('./app/controllers/myController.js');
+
+
+## Alloy.Globals, Alloy.CFG
+
+We need to manually create mock implementations of _Alloy.Globals_ and _Alloy.CFG_ and put them in the global scope. 
 
