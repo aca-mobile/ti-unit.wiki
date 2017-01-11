@@ -21,8 +21,13 @@ it('should show error message when a login error has occured', function(){
 
 Simply call #createControllerMock with the path to your controller, and assign this to a global variable $.
 
-$ = require('tiunit/mockcontroller').createControllerMock('./app/controllers/myController.js');
+beforeEach(function () {
+   // generate the mock
+   $ = require('tiunit/mockcontroller').createControllerMock('./app/controllers/myController.js');
 
+   MockRequire.addMock('user.manager', userManagerMock);
+   controllerUnderTest = require('../app/controllers/authenticate');
+});
 
 ## Alloy.Globals, Alloy.CFG
 
