@@ -67,32 +67,14 @@ describe('authenticate test', function() {
     };
  
     var controllerUnderTest; // class under test
- 
-    $ = {
-        btnAuthenticate: {
-            addEventListener: function(){}
-        },
-        authenticate: {
-            addEventListener: function(){},
-            close: function(){}
-        },
-        username: {
-            addEventListener: function(){},
-            getValue: function(){}
-        },
-        password: {
-            addEventListener: function(){}
-        },
-        windowContainer: {
-            addEventListener: function(){}
-        }
-    };
- 
+
     L = function(s){
         return s;
     };
  
     beforeEach(function () {
+        $ = require('tiunit/mockcontroller').createControllerMock('../app/controllers/authenticate');
+
         MockRequire.addMock('user.manager', userManagerMock);
         controllerUnderTest = require('../app/controllers/authenticate');
     });
